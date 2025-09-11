@@ -16,4 +16,4 @@ if (cor != "Azul" && cor != "vermelho" && cor != "Marrom") {
             console.log("Cor Neutra");
             break;
     }
-}
+}            
